@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/src/output.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/847c355eb6.js" crossorigin="anonymous"></script>
+    <title>Quiz Website</title>
+</head>
+
+<body
+    class="text-[62.5%] m-0 p-0 box-border font-Poppins h-[100vh] flex justify-center items-center bg-[#8ec5fc] bg-gradient-to-tr from-[#8ec5fc] to-[#e0c3fc]">
+    <div class="quiz-section w-[50%] h-auto bg-white border rounded-lg shadow-gray-950">
+        <div class="quiz">
+            <h2 class="question text-[2rem] p-9" id="question">Quiz Question</h2>
+            <hr>
+            <ul class="flex justify-center items-start  flex-col gap-8 px-9 py-9">
+                <li
+                    class=" list-none min-w-[70%] min-h-16 border rounded border-[#e0e0e0] myautpr-28 pl-12 text-[1rem] font-bold flex justify-start items-center">
+                    <input type="radio" name="answer" class="answer w-5 h-5" id="a" />
+                    <label for="a" id="option_1" class="pl-4">Quiz Option</label>
+                </li>
+                <li
+                    class=" list-none min-w-[70%] min-h-16 border rounded border-[#e0e0e0] myautpr-28 pl-12 text-[1rem] font-bold flex justify-start items-center">
+                    <input type="radio" name="answer" class="answer w-5 h-5" id="b" />
+                    <label for="a" id="option_2" class="pl-4">Quiz Option</label>
+                </li>
+                <li
+                    class=" list-none min-w-[70%] min-h-16 border rounded border-[#e0e0e0] myautpr-28 pl-12 text-[1rem] font-bold flex justify-start items-center">
+                    <input type="radio" name="answer" class="answer w-5 h-5" id="c" />
+                    <label for="a" id="option_3" class="pl-4">Quiz Option</label>
+                </li>
+                <li
+                    class=" list-none min-w-[70%] min-h-16 border rounded border-[#e0e0e0] myautpr-28 pl-12 text-[1rem] font-bold flex justify-start items-center">
+                    <input type="radio" name="answer" class="answer w-5 h-5" id="d" />
+                    <label for="a" id="option_4" class="pl-4">Quiz Option</label>
+                </li>
+            </ul>
+            <hr class="border-1 border-black">
+            <div class="btn py-3">
+                <button type="submit"
+                    class="min-w-96 mx-20 pt-4 pb-10 h-10 border rounded-3xl bg-[#7090e7] border-none text-white text-[1rem]"
+                    id="submit">Submit</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="/src/script.js"></script>
+</body>
+
+</html>
